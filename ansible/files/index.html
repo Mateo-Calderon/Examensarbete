@@ -6,16 +6,6 @@
     <title>DevOps Project</title>
 
     <style>
-<div style="margin-top:20px; padding:15px; background:#e0f2fe; border-radius:8px;">
-    <strong>CI/CD Status:</strong>
-    <p>
-        This page was updated automatically through GitHub Actions and Ansible.
-    </p>
-
-    <p>
-        Deployment Test Version: <strong>v2</strong>
-    </p>
-</div>
         body {
             font-family: Arial, sans-serif;
             background-color: #f4f4f4;
@@ -38,6 +28,22 @@
 
         ul {
             line-height: 1.8;
+        }
+
+        .cicd-box {
+            margin-top: 20px;
+            padding: 15px;
+            background: #e0f2fe;
+            border-left: 5px solid #2563eb;
+            border-radius: 8px;
+        }
+
+        .test-box {
+            margin-top: 20px;
+            padding: 15px;
+            background: #fef3c7;
+            border-left: 5px solid orange;
+            border-radius: 8px;
         }
 
         footer {
@@ -66,6 +72,30 @@
         <li>Nginx Web Server</li>
         <li>GitHub Actions CI/CD</li>
     </ul>
+
+    <div class="cicd-box">
+        <strong>CI/CD Status:</strong>
+        <p>
+            This page was updated automatically through GitHub Actions and Ansible.
+        </p>
+
+        <p>
+            Deployment Test Version: <strong>v2</strong>
+        </p>
+    </div>
+
+    <div class="test-box">
+        <h2>CI/CD TEST</h2>
+
+        <p>
+            Detta är en privat testuppdatering för att verifiera att GitHub Actions
+            och Ansible fungerar korrekt.
+        </p>
+
+        <p>
+            Version: <strong>TEST-1</strong>
+        </p>
+    </div>
 
     <footer>
         DEVOPS24 Exam Project
